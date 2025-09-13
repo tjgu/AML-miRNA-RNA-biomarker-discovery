@@ -33,9 +33,9 @@ Using **survival-informed principal component analysis** coupled with **support 
 ## 📂 Repository Contents
 The provided code supports:
 - Data preprocessing
+- Ensemble analysis framework
 - Survival-informed feature extraction
-- Ensemble learning framework
-- Multi-cohort validation
+- Multi-cohort validation through SVM models
 
 ---
 
