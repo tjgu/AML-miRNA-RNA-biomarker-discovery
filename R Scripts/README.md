@@ -3,41 +3,49 @@
 This repository contains R scripts used for integrative analyses of **gene expression** and **miRNA expression** in Acute Myeloid Leukemia (AML) across multiple cohorts (TCGA-LAML, BEATAML2.0, and GAML).  
 The scripts cover **exploratory data analysis (EDA)**, **survival-informed PCA**, **SVM-based classification**, and **miRNA–gene integration**.
 
-Repository Structure
+AML_Epitranscriptomic_Biomarkers/
 │
 ├── Gene_Expression/
 │   ├── TCGA-LAML/
-│   │   ├── Survival_Based_PCA_Analysis/tcga_pca_survival_analysis.R
+│   │   ├── Survival_Based_PCA_Analysis/
+│   │   │   └── tcga_pca_survival_analysis.R
 │   │   └── Clinical_EDA/
 │   │       ├── tcga_pca_by_demographics.R
 │   │       └── tcga_clinical_eda_survival.R
-│   ├── Cohort Comparison/
-│   │   ├── tcga_svm_classification.R
-│   │   └── beataml_svm_classification.R
-│   └── BEATAML2.0/
-│       ├── Survival_Based_PCA_Analysis/beataml_pca_survival_analysis.R
-│       └── Clinical_EDA/
-│           ├── beataml_clinical_eda_survival.R
-│           └── beataml_pca_by_demographics.R
+│   │
+│   ├── BEATAML2.0/
+│   │   ├── Survival_Based_PCA_Analysis/
+│   │   │   └── beataml_pca_survival_analysis.R
+│   │   └── Clinical_EDA/
+│   │       ├── beataml_clinical_eda_survival.R
+│   │       └── beataml_pca_by_demographics.R
+│   │
+│   └── Cohort_Comparison/
+│       ├── tcga_svm_classification.R
+│       └── beataml_svm_classification.R
 │
 ├── miRNA_Expression/
 │   ├── TCGA-LAML/
-│   │   ├── Survival_Based_PCA_Analysis/tcga_pca_survival_analysis.R
-│   │   └── Clinical_EDA/tcga_pca_by_demographics.R
+│   │   ├── Survival_Based_PCA_Analysis/
+│   │   │   └── tcga_pca_survival_analysis.R
+│   │   └── Clinical_EDA/
+│   │       └── tcga_pca_by_demographics.R
+│   │
 │   ├── GAML/
 │   │   ├── Wilcoxon/
 │   │   │   ├── gaml_wilcoxon_sign_rank_test.R
 │   │   │   └── gaml_pca_all_vs_sig_mirna.R
-│   │   └── Descriptive/gaml_histology_eda.R
-│   └── Cohort Comparison/
+│   │   └── Descriptive/
+│   │       └── gaml_histology_eda.R
+│   │
+│   └── Cohort_Comparison/
 │       ├── gaml_svm_classification.R
 │       └── tcga_svm_classification.R
 │
-├── Integration/
-│   ├── svm_mirna-gene_pairs.R
-│   └── tcga_correlation_analysis_mirna-gene_pairs.R
+└── Integration/
+    ├── svm_mirna-gene_pairs.R
+    └── tcga_correlation_analysis_mirna-gene_pairs.R
 
----
 
 ## Repository Structure
 
