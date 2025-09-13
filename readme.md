@@ -9,7 +9,7 @@ In this work, we developed a **robust ensemble framework** that integrates **gen
 
 Using **survival-informed principal component analysis** coupled with **support vector machine (SVM) classifiers**, we identified:
 
-- **19-gene prognostic panel**  
+- **19-gene panel**  
   - Includes established oncogenes (*HMGA2*, *TAL1*)  
   - Includes novel candidates (*MLEC*, *NAGLU*)
 
@@ -21,11 +21,12 @@ Using **survival-informed principal component analysis** coupled with **support 
 - **10 biologically coherent miRNA–gene regulatory pairs**  
   - Further improved patient stratification performance
 
-- **Integrated miRNA:target models** achieved the highest performance:  
+- **Integrated miRNA:target models achieved the highest performance**  
   - **AUC = 0.933**, outperforming single-omic models  
   - Underscored the complementary roles of **oncogenic mRNAs** and **tumor-suppressive miRNAs**
 
-- Results were validated across **multiple AML cohorts**, highlighting reproducibility and clinical relevance.
+- **Results were validated across multiple AML cohorts**
+  - highlighting reproducibility and clinical relevance
 
 ---
 
