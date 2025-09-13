@@ -1,6 +1,6 @@
 # Discovery of Epitranscriptomic Risk-Specific Biomarkers in Acute Myeloid Leukemia
 
-This repository contains the **analysis code and workflows** used in our study of multi-omic integration for **precision risk stratification** in Acute Myeloid Leukemia (AML).
+This repository contains the **analysis R scripts and workflows** used in our study of multi-omic integration for **precision risk stratification** in Acute Myeloid Leukemia (AML).
 
 ---
 
@@ -14,16 +14,14 @@ Using **survival-informed principal component analysis** coupled with **support 
   - Includes novel candidates (*MLEC*, *NAGLU*)
 
 - **16-miRNA panel**  
-  - e.g., *miR-181a-3p*, *miR-3613-5p*  
+  - Includes established tumore processors (*hsa-miR-26a-5p*, *hsa-miR-335-5p*)
+  - Includes novel candidates (*hsa-miR-3613-5p*, "hsa-miR-197-3p")
   - Demonstrated strong predictive power
 
 - **10 biologically coherent miRNA–gene regulatory pairs**  
   - Further improved patient stratification performance
 
----
-
-## 📊 Key Results
-- **Integrated gene–miRNA models** achieved the highest performance:  
+- **Integrated miRNA:target models** achieved the highest performance:  
   - **AUC = 0.933**, outperforming single-omic models  
   - Underscored the complementary roles of **oncogenic mRNAs** and **tumor-suppressive miRNAs**
 
@@ -48,8 +46,8 @@ This framework demonstrates how **multi-epitranscriptomic profiling** can advanc
 ## 📖 Citation
 If you use this code, please cite our manuscript:
 
-> *Discovery of Epitranscriptomic Risk-Specific Biomarkers in Acute Myeloid Leukemia*  
-> Authors: [Your Name(s)]  
+> *Discovery of Epitranscriptomic Risk-Specific Biomarkers in Acute Myeloid Leukemia Through Ensemble Analysis and Multi-Omics Integration across Multiple Cohorts*  
+> Authors: [Dona Hasini Gammune, Doan Bui, Tongjun Gu]  
 > [Journal/Preprint], Year.  
 
 (Preprint/DOI link will be added here upon publication.)
