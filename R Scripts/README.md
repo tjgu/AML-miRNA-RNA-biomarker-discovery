@@ -50,7 +50,7 @@ AML_Epitranscriptomic_Biomarkers/
 └── Integration/
     ├── svm_mirna-gene_pairs.R
     └── tcga_correlation_analysis_mirna-gene_pairs.R
-
+```
 ## Repository Structure
 
 ### Gene Expression
@@ -88,7 +88,7 @@ AML_Epitranscriptomic_Biomarkers/
 
 ---
 
-## Dependencies
+## 🛠 Dependencies
 
 All scripts are written in **R** and rely on the following packages:
 
