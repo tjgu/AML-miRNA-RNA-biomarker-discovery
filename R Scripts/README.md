@@ -88,7 +88,7 @@ AML_Epitranscriptomic_Biomarkers/
 
 ---
 
-## 📂 Dependencies
+## Dependencies
 
 All scripts are written in **R** and rely on the following packages:
 
