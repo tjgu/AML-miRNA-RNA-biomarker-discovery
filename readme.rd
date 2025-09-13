@@ -1,15 +1,55 @@
-Discovery of Epitranscriptomic Risk-Specific Biomarkers in Acute Myeloid Leukemia
+# Discovery of Epitranscriptomic Risk-Specific Biomarkers in Acute Myeloid Leukemia
 
-This repository contains the analysis code and workflows used in our study of multi-omic integration for precision risk stratification in Acute Myeloid Leukemia (AML).
+This repository contains the **analysis code and workflows** used in our study of multi-omic integration for **precision risk stratification** in Acute Myeloid Leukemia (AML).
 
-In this work, we developed a robust ensemble framework that integrates gene expression and microRNA (miRNA) expression across three large, independent AML cohorts. Using survival-informed principal component analysis coupled with support vector machine (SVM) classifiers, we identified:
+---
 
-A 19-gene prognostic panel (including oncogenes such as HMGA2 and TAL1, and novel candidates such as MLEC and NAGLU)
+## ✨ Overview
+In this work, we developed a **robust ensemble framework** that integrates **gene expression** and **microRNA (miRNA) expression** across three large, independent AML cohorts.
 
-A 16-miRNA panel (e.g., miR-181a-3p, miR-3613-5p) with strong predictive power
+Using **survival-informed principal component analysis** coupled with **support vector machine (SVM) classifiers**, we identified:
 
-10 biologically coherent miRNA–gene regulatory pairs that enhance stratification performance
+- **19-gene prognostic panel**  
+  - Includes established oncogenes (*HMGA2*, *TAL1*)  
+  - Includes novel candidates (*MLEC*, *NAGLU*)
 
-By integrating these signatures, the combined gene–miRNA models achieved the highest performance (AUC = 0.933), surpassing single-omic models and underscoring the complementary roles of mRNAs and miRNAs.
+- **16-miRNA panel**  
+  - e.g., *miR-181a-3p*, *miR-3613-5p*  
+  - Demonstrated strong predictive power
 
-The provided code supports data preprocessing, survival-informed feature extraction, ensemble learning, and validation across cohorts, enabling reproducible biomarker discovery. This framework highlights the importance of multi-epitranscriptomic profiling for advancing risk-adapted therapy in AML.
+- **10 biologically coherent miRNA–gene regulatory pairs**  
+  - Further improved patient stratification performance
+
+---
+
+## 📊 Key Results
+- **Integrated gene–miRNA models** achieved the highest performance:  
+  - **AUC = 0.933**, outperforming single-omic models  
+  - Underscored the complementary roles of **oncogenic mRNAs** and **tumor-suppressive miRNAs**
+
+- Results were validated across **multiple AML cohorts**, highlighting reproducibility and clinical relevance.
+
+---
+
+## 📂 Repository Contents
+The provided code supports:
+- Data preprocessing
+- Survival-informed feature extraction
+- Ensemble learning framework
+- Multi-cohort validation
+
+---
+
+## 🔬 Significance
+This framework demonstrates how **multi-epitranscriptomic profiling** can advance **risk-adapted therapy** in AML, paving the way for **precision biomarker discovery** and **improved patient stratification**.
+
+---
+
+## 📖 Citation
+If you use this code, please cite our manuscript:
+
+> *Discovery of Epitranscriptomic Risk-Specific Biomarkers in Acute Myeloid Leukemia*  
+> Authors: [Your Name(s)]  
+> [Journal/Preprint], Year.  
+
+(Preprint/DOI link will be added here upon publication.)
