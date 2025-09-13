@@ -1,7 +1,11 @@
 # AML Epitranscriptomic Biomarkers (R Scripts)
 
-This repository contains R scripts used for integrative analyses of **gene expression** and **miRNA expression** in Acute Myeloid Leukemia (AML) across multiple cohorts (TCGA-LAML, BEATAML2.0, and GAML).  
+This repository contains R scripts used for integrative analyses of **gene expression** and **miRNA expression** in Acute Myeloid Leukemia (AML) across multiple cohorts (**TCGA-LAML**, **BEATAML2.0**, and **GAML**).  
 The scripts cover **exploratory data analysis (EDA)**, **survival-informed PCA**, **SVM-based classification**, and **miRNA–gene integration**.
+
+---
+
+## 📂 Repository Structure
 
 ```plaintext
 AML_Epitranscriptomic_Biomarkers/
