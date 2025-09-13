@@ -53,7 +53,7 @@ AML_Epitranscriptomic_Biomarkers/
 
 ## Repository Structure
 
-### 🔹 Gene Expression
+### Gene Expression
 - **TCGA-LAML/**
   - `Survival_Based_PCA_Analysis/tcga_pca_survival_analysis.R` – PCA guided by survival outcomes.  
   - `Clinical_EDA/tcga_pca_by_demographics.R` – PCA stratified by demographics.  
@@ -68,7 +68,7 @@ AML_Epitranscriptomic_Biomarkers/
   - `tcga_svm_classification.R` – TCGA-LAML SVM classification models.  
   - `beataml_svm_classification.R` – BEATAML SVM classification models.  
 
-### 🔹 miRNA Expression
+### miRNA Expression
 - **TCGA-LAML/**
   - `Survival_Based_PCA_Analysis/tcga_pca_survival_analysis.R` – Survival-informed PCA for TCGA miRNAs.  
   - `Clinical_EDA/tcga_pca_by_demographics.R` – Demographic PCA analysis for TCGA miRNAs.  
@@ -82,13 +82,13 @@ AML_Epitranscriptomic_Biomarkers/
   - `gaml_svm_classification.R` – SVM classification for GAML.  
   - `tcga_svm_classification.R` – SVM classification for TCGA miRNAs.  
 
-### 🔹 Integration
+### Integration
 - **svm_mirna-gene_pairs.R** – SVM classification models using paired miRNA and gene expression data.  
 - **tcga_correlation_analysis_mirna-gene_pairs.R** – Correlation analysis between miRNAs and their target genes in TCGA-LAML.
 
 ---
 
-## Dependencies
+## 📂 Dependencies
 
 All scripts are written in **R** and rely on the following packages:
 
