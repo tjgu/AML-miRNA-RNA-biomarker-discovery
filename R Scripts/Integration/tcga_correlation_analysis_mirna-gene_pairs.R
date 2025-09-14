@@ -151,7 +151,7 @@ for (i in 1:nrow(pairs_df)) {
   if (nrow(df_filtered) < 10) next
   
   cor_val <- cor(df_filtered$log_gene, df_filtered$log_mir)
-  test_result <- cor.test(df_filtered$log_gene, df_filtered$log_mir, method = "pearson")
+  test_result <- cor.test(df_filtered$log_gene, df_filtered$log_mir, method = "spearman")
   p_val <- signif(test_result$p.value, 3)
   
   cor_summary <- rbind(cor_summary, data.frame(
