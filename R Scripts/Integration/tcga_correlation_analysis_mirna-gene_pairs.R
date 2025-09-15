@@ -5,7 +5,7 @@
 # Description:
 #   - Load and preprocess TCGA gene and miRNA expression data
 #   - Identify significant genes and miRNAs for analysis
-#   - Compute Pearson correlations for predefined miRNA–gene pairs
+#   - Compute spearman correlations for predefined miRNA–gene pairs
 #   - Apply log2 transformation and remove outliers
 #   - Summarize correlations and p-values
 #   - Generate scatterplots with regression lines
@@ -187,7 +187,7 @@ for (name in names(high_corr_data)) {
     geom_smooth(method = "lm", color = "red", se = TRUE) +
     labs(
       title = paste0(gene, " vs ", mir,
-                     "\nPearson Correlation = ", round(cor_val, 3),
+                     "\nspearman Correlation = ", round(cor_val, 3),
                      " (p = ", signif(p_val, 3), ")"),
       x = expression(log[2]("Gene Expression (CPM)")),
       y = expression(log[2]("miRNA Expression (CPM)"))
