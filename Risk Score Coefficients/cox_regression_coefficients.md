@@ -25,13 +25,15 @@ The following coefficients can be used to compute patient-level risk scores. Pat
 
 ### Usage
 
-- Risk score for patient *i* can be computed as:  
+- Risk score for patient *i* can be computed as:
 
   $$
-  \text{Risk Score}_i = \sum_j (\beta_j \times x_{ij})
- $$
+  \text{RiskScore}_i \;=\; \sum_{j=1}^{p} \beta_j \, x_{ij}
+  $$
 
-  where \( x_{ij} \) is the normalized expression of biomarker \( j \) for patient \( i \), and \( \beta_j \) is the coefficient above.  
+  where:
+  - \(x_{ij}\) = normalized expression of biomarker \(j\) for patient \(i\)  
+  - \(\beta_j\) = Cox regression coefficient for biomarker \(j\)  
 
 - Patients with **Risk Score ≥ 0.021** are classified as **High-Risk AML**.  
 - Patients with **Risk Score < 0.021** are classified as **Low-Risk AML**.  
