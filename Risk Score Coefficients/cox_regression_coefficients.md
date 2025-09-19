@@ -27,10 +27,9 @@ The following coefficients can be used to compute patient-level risk scores. Pat
 
 - Risk score for patient *i* can be computed as:
 
-
-<p align="center">
-  \(\text{RiskScore}_i = \sum_{j=1}^{p} \beta_j \, x_{ij}\)
-</p>
+```math
+  \text{RiskScore}_i = \sum_{j=1}^{p} \beta_j \, x_{ij}
+```
 
 
   where:
