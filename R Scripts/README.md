@@ -50,6 +50,8 @@ AML_Epitranscriptomic_Biomarkers/
 └── Integration/
     ├── svm_mirna-gene_pairs.R
     └── tcga_correlation_analysis_mirna-gene_pairs.R
+    └── tcga_cox_risk_model.R
+
 ```
 ---
 ## 📑 Script Descriptions
@@ -86,6 +88,7 @@ AML_Epitranscriptomic_Biomarkers/
 ### 🧬 Integration
 - **svm_mirna-gene_pairs.R** – SVM classification models using paired miRNA and gene expression data.  
 - **tcga_correlation_analysis_mirna-gene_pairs.R** – Correlation analysis between miRNAs and their target genes in TCGA-LAML.
+- **tcga_cox_risk_model.R** – Cox proportional hazards modeling integrating gene and miRNA features in TCGA-LAML to derive risk scores, compute median/IQR thresholds, and visualize distributions across ELN categories.
 
 ---
 
