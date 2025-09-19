@@ -25,7 +25,7 @@ The following coefficients can be used to compute patient-level risk scores. Pat
 
 ### Usage
 
-- Risk score for patient *i* can be computed as:
+- Risk score for patient $i$ can be computed as:
 
 $$\text{Risk Score}_i = \sum_{j}\left(\beta_j \times x_{ij}\right)$$
 
