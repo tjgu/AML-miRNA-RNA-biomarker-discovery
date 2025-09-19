@@ -1,8 +1,8 @@
 # Cox Regression Coefficients for Candidate Biomarkers
 
-This document summarizes the Cox proportional hazards regression coefficients (β) and standard errors (SE) for the selected **miRNA** and **gene** biomarkers in TCGA-LAML.  
+This document summarizes the Cox proportional hazards regression coefficients ($\beta$) and standard errors (SE) for the selected **miRNA** and **gene** biomarkers of final **miRNA:gene** pairs in TCGA-LAML cohort.  
 
-The following coefficients can be used to compute patient-level risk scores. Patients with scores **≥ 0.021** can be classified as having **high-risk AML**.
+The following coefficients can be used to compute patient-level risk scores. Patients with scores **$\geq$ 0.021** can be classified as having **high-risk AML**.
 
 | Biomarker       | Coefficient (β) | SE          |
 |-----------------|-----------------|-------------|
