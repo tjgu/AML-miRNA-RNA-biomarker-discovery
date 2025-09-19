@@ -4,7 +4,7 @@ This document summarizes the Cox proportional hazards regression coefficients ($
 
 The following coefficients can be used to compute patient-level risk scores. Patients with scores **$\geq$ 0.021** can be classified as having **high-risk AML**.
 
-| Biomarker       | Coefficient (β) | SE          |
+| Biomarker       | Coefficient ($\beta$) | SE          |
 |-----------------|-----------------|-------------|
 | hsa-miR-26a-5p  | -8.56 × 10⁻²    | 6.98 × 10⁻⁴ |
 | hsa-miR-32-5p   |  7.52 × 10⁻²    | 5.26 × 10⁻³ |
