@@ -27,7 +27,7 @@ The following coefficients can be used to compute patient-level risk scores. Pat
 
 - Risk score for patient $i$ can be computed as:
 
-$$\text{Risk Score}_i = \sum_{j}\left(\beta_j \times x_{ij}\right)$$
+$$\text{Risk Score}_i = \sum_{j}\left(\beta_j x_{ij}\right)$$
 
   where $x_{ij}$ is the normalized expression of biomarker $j$ for patient $i$ and  $\beta_j$ is the Cox regression coefficient for biomarker $j$ 
 
