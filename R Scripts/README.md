@@ -120,7 +120,7 @@ TarBase → correlation filtering → final regulatory set
 - Scripts that integrate matched miRNA + gene expression through validated interactions:
  - tcga_correlation_analysis_mirna-gene_pairs.R: Calculates correlations between experimentally validated miRNA–gene pairs
  - svm_mirna-gene_pairs.R: Builds SVM classifiers using final filtered miRNA–gene regulatory pairs.
-- tcga_cox_risk_model.R: Constructs a Cox molecular risk score using combined gene + miRNA biomarkers.
+
 
 
 🔁 Cross-cohort validation
@@ -135,6 +135,7 @@ TarBase → correlation filtering → final regulatory set
 
 📈 5. Risk Prediction (Cox Models + AIC Comparisons)
 
+- tcga_cox_risk_model.R: Constructs a Cox molecular risk score using combined gene + miRNA biomarkers.
 - added_prognostic_value_beyond_ELN2022.R implements all survival models used in the manuscript:
 
   - Model 1 — Clinical predictors + ELN-2022
