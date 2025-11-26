@@ -98,9 +98,8 @@ A reference script showing the full derivation of ELN-2022 rules
   - Clinical EDA: Demographic analysis, OS distribution, Kaplan–Meier plotting.
 
 - BEATAML2.0
-
-Scripts parallel the TCGA workflows to allow cross-cohort validation of gene-level patterns.
-Used to evaluate consistency of survival-related PCs and clinical associations.
+  - Scripts parallel the TCGA workflows to allow cross-cohort validation of gene-level patterns.
+  - Used to evaluate consistency of survival-related PCs and clinical associations.
 
 
 🧬 3. miRNA Expression Analysis
