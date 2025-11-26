@@ -21,8 +21,8 @@ Using **survival-informed principal component analysis** coupled with **support 
 - **10 biologically coherent miRNA–gene regulatory pairs**  
   - Further improved patient stratification performance
 
-- **Integrated miRNA:target models achieved the highest performance**  
-  - **AUC = 0.933**, outperforming single-omic models  
+- **Integrated miRNA:target models achieved high performance**  
+  - **AUC = 0.923**, outperforming single-omic models  
   - Underscored the complementary roles of **oncogenic mRNAs** and **tumor-suppressive miRNAs**
 
 - **Results were validated across multiple AML cohorts**
