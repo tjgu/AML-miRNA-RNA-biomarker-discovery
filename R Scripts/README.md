@@ -62,10 +62,11 @@ Cross-cohort validation, including BEATAML2.0, ESAML, and GAML
 │
 ├── Integration/
 │   ├── svm_mirna-gene_pairs.R
-│   ├── tcga_correlation_analysis_mirna-gene_pairs.R
-│   └── tcga_cox_risk_model.R
+│   └──  tcga_correlation_analysis_mirna-gene_pairs.R
+│  
 │
 ├── Risk_Prediction/
+|   ├── tcga_cox_risk_model.R 
 │   └── added_prognostic_value_beyond_ELN2022.R
 │
 ├── Validation/
