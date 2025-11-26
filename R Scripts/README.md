@@ -169,15 +169,3 @@ Install all required packages:
 
 All scripts assume cohort files follow standardized naming conventions
 (TCGA, BEATAML2.0, ESAML, GAML).
-
-Risk score scripts generate:
-
-β-coefficient tables (CV averaged & full model)
-
-Median/IQR thresholds
-
-Predicted risk groups
-
-Violin plots, PCAs, and KM curves
-
-SVM scripts save predicted probabilities, confusion matrices, ROC curves, and metrics across datasets.
