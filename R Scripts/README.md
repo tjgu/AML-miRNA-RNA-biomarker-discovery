@@ -18,8 +18,9 @@ Molecular risk score generation & comparisons with ELN-2022
 
 Cross-cohort validation, including BEATAML2.0, ESAML, and GAML
 
-📁 Repository Structure
 
+📁 Repository Structure
+---
 ├── ELN_2022/
 │   ├── BEATAML_ELN2022_classification.R
 │   ├── Derivation of ELN2022
@@ -154,12 +155,13 @@ Includes:
 
 Install all required packages:
 
-install.packages(c(
+```install.packages(c(
   "survival","survminer","ggplot2","dplyr","tidyr","glmnet",
   "ggpubr","pheatmap","gridExtra","e1071","pROC",
   "reshape2","patchwork","plotROC","paletteer",
   "VennDiagram","eulerr"
 ))
+```
 
 📘 Notes
 
