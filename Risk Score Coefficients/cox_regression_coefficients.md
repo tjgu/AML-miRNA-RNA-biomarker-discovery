@@ -32,7 +32,7 @@ The following coefficients can be used to compute patient-level risk scores. Pat
   \text{Risk Score}_i = \sum_j (\beta_j \times x_{ij})
   $$
 
-  where \( x_{ij} \) is the normalized expression of biomarker \( j \) for patient \( i \), and \( \beta_j \) is the coefficient above.  
+  where $ x_{ij} $ is the normalized expression of biomarker $ j$ for patient $i$, and $ \beta_j $ is the coefficient above.  
 
 - Patients with **Risk Score ≥ 0.021** are classified as **High-Risk AML**.  
 - Patients with **Risk Score < 0.021** are classified as **Low-Risk AML**.  
