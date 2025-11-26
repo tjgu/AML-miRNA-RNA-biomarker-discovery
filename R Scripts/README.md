@@ -72,119 +72,83 @@ Cross-cohort validation, including BEATAML2.0, ESAML, and GAML
 │
 └── README.md
 
-📌 Folder-Level Descriptions
+---
+
+📌 ## Repository Structure
 🔵 1. ELN_2022/
 
 Scripts for deriving ELN-2022 AML risk classification using cytogenetic abnormalities and molecular markers.
 Includes ELN-2022 classification pipelines for:
 
-TCGA-LAML
+- TCGA-LAML
 
-BEATAML2.0
+- BEATAML2.0
 
-ESAML
+- ESAML
 
 A reference script showing the full derivation of ELN-2022 rules
 
 🧬 2. Gene Expression Analysis
-TCGA-LAML
+- TCGA-LAML
+  - Survival PCA: Identifies survival-associated axes of transcriptional variation.
+  - Clinical EDA: Demographic analysis, OS distribution, Kaplan–Meier plotting.
 
-Survival PCA: Identifies survival-associated axes of transcriptional variation.
-
-Clinical EDA: Demographic analysis, OS distribution, Kaplan–Meier plotting.
-
-BEATAML2.0
+- BEATAML2.0
 
 Scripts parallel the TCGA workflows to allow cross-cohort validation of gene-level patterns.
 Used to evaluate consistency of survival-related PCs and clinical associations.
 
+
 🧬 3. miRNA Expression Analysis
-TCGA-LAML
+- TCGA-LAML
+  - Survival-based PCA
+  - PCA stratified by demographic variables
 
-Survival-based PCA
+- GAML Cohort
+  - Wilcoxon Rank-Sum differential expression (Tumor vs Normal)
+  - PCA using all vs significant miRNAs
+  - Histology-based exploratory analysis
 
-PCA stratified by demographic variables
-
-GAML Cohort
-
-Wilcoxon Rank-Sum differential expression (Tumor vs Normal)
-
-PCA using all vs significant miRNAs
-
-Histology-based exploratory analysis
-
-Cohort Comparison (Cross-Cohort Validation)
-
-SVM classification scripts for:
-
-TCGA miRNA panels
-
-GAML miRNA panels
-Used to confirm robustness of miRNA signatures across independent cohorts.
 
 🔗 4. Integration (miRNA–Gene Regulatory Modeling)
+TarBase → correlation filtering → final regulatory set
 
-Scripts that integrate matched miRNA + gene expression through validated interactions:
+- Scripts that integrate matched miRNA + gene expression through validated interactions:
+ - tcga_correlation_analysis_mirna-gene_pairs.R: Calculates correlations between experimentally validated miRNA–gene pairs
+ - svm_mirna-gene_pairs.R: Builds SVM classifiers using final filtered miRNA–gene regulatory pairs.
+- tcga_cox_risk_model.R: Constructs a Cox molecular risk score using combined gene + miRNA biomarkers.
 
-svm_mirna-gene_pairs.R
-Builds SVM classifiers using final filtered miRNA–gene regulatory pairs.
-
-tcga_correlation_analysis_mirna-gene_pairs.R
-Calculates correlations between experimentally validated miRNA–gene pairs
-(TarBase → correlation filtering → final regulatory set).
-
-tcga_cox_risk_model.R
-Constructs a Cox molecular risk score using combined gene + miRNA biomarkers.
-Computes CV betas, risk score distribution, median splits, KM curves.
 
 🔁 Cross-cohort validation
-Gene Expression Models:
-Validated from TCGA-LAML → BEATAML2.0 → ESAML → GAML (when data are available for the modality).
+- Gene Expression Models:
+  - Validated from TCGA-LAML → BEATAML2.0 → ESAML → GAML (when data are available for the modality).
 
-miRNA Models:
-Validated from TCGA-LAML → GAML, since GAML provides the tumor/normal miRNA expression needed for cross-cohort evaluation.
+- miRNA Models:
+  - Validated from TCGA-LAML → GAML, since GAML provides the tumor/normal miRNA expression needed for cross-cohort evaluation.
 
-Integrated miRNA:Gene Pair Models:
-Validated from TCGA-LAML → GAML, ensuring regulatory pair signatures generalize across independent datasets.
+- Integrated miRNA:Gene Pair Models:
+  - Validated from TCGA-LAML → GAML, ensuring regulatory pair signatures generalize across independent datasets.
 
 📈 5. Risk Prediction (Cox Models + AIC Comparisons)
 
-added_prognostic_value_beyond_ELN2022.R implements all survival models used in the manuscript:
+- added_prognostic_value_beyond_ELN2022.R implements all survival models used in the manuscript:
 
-Model 1 — Clinical predictors + ELN-2022
+  - Model 1 — Clinical predictors + ELN-2022
 
-Model 2 — Clinical predictors + ELN-2022 + Molecular Risk Score
+  - Model 2 — Clinical predictors + ELN-2022 + Molecular Risk Score
 
-Model 3A — ELN-based categorical classification
+  - Model 3A — ELN-based categorical classification
 
-Model 3B — Molecular Risk Group (High/Low)
+  - Model 3B — Molecular Risk Group (High/Low)
 
-Model 4A/4B — miRNA+gene panels with/without ELN
+  - Model 4A/4B — miRNA+gene panels with/without ELN
 
-Model 5A/5B — Gene-only panels with/without ELN
+  - Model 5A/5B — Gene-only panels with/without ELN
 
 Includes:
 ✔ AIC computation
 ✔ Model comparison
 ✔ Assessment of added prognostic value beyond ELN-2022
-
-🧪 6. Validation (Cross-Cohort Consistency)
-
-Scripts used to validate predictive performance across cohorts:
-
-svm_validation_gene.R
-
-svm_validation_miRNA.R
-
-Validation covers each modality independently:
-
-Gene-only models
-
-miRNA-only models
-
-Integrated miRNA:gene pair models
-
-Ensures robustness across TCGA, BEATAML2.0, ESAML, and GAML.
 
 📦 Dependencies
 
