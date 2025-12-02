@@ -122,6 +122,10 @@ genes_novel <- c(genes_Adverse_u, genes_Favorable_u)
 # Union of all "signal" genes to exclude when sampling random panels
 signal_genes <- unique(c(genes_known, genes_novel, genes_used))
 
+top_genes <- c("HMGA2", "FHL2", "DEPDC7", "MLEC", "ZNF793", "CTGF", "NAGLU", "TAL1",
+               "CCDC57", "MDH2", "MRPL16", "C1QBP", "IRF8", "GNL3", "APOE", "GATA1",
+               "RNF182", "CXCL3", "NCKAP5L")
+
 # -------------------------------
 # Helper: build BinaryRisk (Adverse vs Favorable)
 # -------------------------------
@@ -148,7 +152,7 @@ candidate_genes <- intersect(gene_columns, colnames(survival_data_clean))
 non_sig_genes   <- setdiff(candidate_genes, signal_genes)
 
 # Random panel size = length of "known+novel" panel
-random_panel_size <- length(signal_genes)
+random_panel_size <- length(top_genes)
 cat("Sampling", target_n, "random panels of size", random_panel_size,
     "from", length(non_sig_genes), "non-significant genes.\n")
 
