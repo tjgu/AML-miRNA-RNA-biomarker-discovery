@@ -157,7 +157,7 @@ for (risk in risk_groups) {
   adj_pvals <- p.adjust(summary_df[, "Pr(>|z|)"], method = "fdr")
   summary_df <- data.frame(cbind(summary_df, adj_pval = adj_pvals))
   
-  significant_pcs <- rownames(summary_df)[summary_df$adj_pval < 0.2 & grepl("^PC", rownames(summary_df))]
+  significant_pcs <- rownames(summary_df)[summary_df$adj_pval < 0.05 & grepl("^PC", rownames(summary_df))]
   if (length(significant_pcs) == 0) next
   
   pc_indices <- as.numeric(gsub("PC", "", significant_pcs))
