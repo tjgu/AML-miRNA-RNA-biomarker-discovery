@@ -49,6 +49,10 @@ The provided code supports:
 This framework demonstrates how **transcriptional regulatory profiles** can advance **risk-adapted therapy** in AML, paving the way for **precision biomarker discovery** and **improved patient stratification**.
 
 ---
+## 🔬 Contact
+tgu at versiti.org
+
+---
 
 ## 📖 Citation
 If you use this code, please cite our manuscript:
