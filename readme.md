@@ -59,6 +59,6 @@ If you use this code, please cite our manuscript:
 
 > *Discovery of miRNA–RNA Biomarkers for Risk Stratification in Acute Myeloid Leukemia with Multi-Cohort Validation*  
 > Authors: [Dona Hasini Gammune, Doan Bui, Tongjun Gu]  
-> [Journal/Preprint], Year.  
+> [bioRxiv], 2025.  
 
-(Preprint/DOI link will be added here upon publication.)
+([Preprint/DOI link will be added here upon publication.](https://www.biorxiv.org/content/10.1101/2025.11.26.690852v2.abstract))
