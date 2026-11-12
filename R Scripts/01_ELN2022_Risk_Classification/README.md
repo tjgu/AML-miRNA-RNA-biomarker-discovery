@@ -6,11 +6,11 @@ The scripts use rule-based interpretation of available cytogenetic, fusion, and 
 
 ## Scripts
 
-| Script | Cohort | Expected input file | Main classification fields |
-|---|---|---|---|
-| `TCGA_ELN2022_classification.R` | TCGA-LAML | `TCGA_Clinical_update.csv` | `CYTOGENETICS`, `CYTOGENETIC_CODE_OTHER`, `Mutations` |
-| `BEATAML_ELN2022_classification.R` | BEATAML2.0 | `data_clinical_patient_orderd_BAML_All.csv` | `karyotype`, `otherCytogenetics`, `consensusAMLFusions`, `variantSummary`, and mutation indicator columns |
-| `ESAML_ELN2022_classification.R` | ESAML | `processed_Phenotype.csv` | `Cytogenetics`, `mutGenes` |
+| Script | Cohort |  Main classification fields |
+|---|---|---|
+| `TCGA_ELN2022_classification.R` | TCGA-LAML |  `CYTOGENETICS`, `CYTOGENETIC_CODE_OTHER`, `Mutations` |
+| `BEATAML_ELN2022_classification.R` | BEATAML2.0 |  `karyotype`, `otherCytogenetics`, `consensusAMLFusions`, `variantSummary`, and mutation indicator columns |
+| `ESAML_ELN2022_classification.R` | ESAML |`Cytogenetics`, `mutGenes` |
 
 Prepare the input files in the formats expected by the scripts. The TCGA and BEATAML scripts include comments describing the preparation of their input files. Built-in default paths refer to the original working environment, so **explicit input and output paths are recommended**.
 
