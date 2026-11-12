@@ -52,8 +52,8 @@ Uses principal component analysis and survival modeling to identify survival-ass
 
 Contains two analysis folders:
 
-- **`Gene_Based/`** — Compares selected gene features, trains SVM classifiers using TCGA-LAML, and evaluates performance in external cohorts including ESAML and GAML.
-- **`miRNA_Based/`** — Trains SVM classifiers using TCGA-LAML miRNA panels and evaluates performance in GAML.
+- **`Gene_Specific/`** — Compares selected gene features, trains SVM classifiers using TCGA-LAML, and evaluates performance in external cohorts including ESAML and GAML.
+- **`miRNA_Specific/`** — Trains SVM classifiers using TCGA-LAML miRNA panels and evaluates performance in GAML.
 
 Classification performance is assessed using ROC curves and area under the curve (AUC).
 
