@@ -1,48 +1,46 @@
 # Discovery of miRNA–RNA Biomarkers for Risk Stratification in Acute Myeloid Leukemia with Multi-Cohort Validation
 
-This repository contains the **analysis R scripts and workflows** used in our study of multi-omic integration for **precision risk stratification** in Acute Myeloid Leukemia (AML).
+This repository contains the **R scripts and analytical workflows** developed for our study investigating gene expression, microRNA (miRNA) expression, and miRNA–gene regulatory interactions for risk stratification in acute myeloid leukemia (AML).
+
+The analyses incorporate multiple  AML cohorts, including **TCGA-LAML, BEATAML2.0, ESAML, and GAML**, and use the European LeukemiaNet 2022 (ELN-2022) risk classification framework.
 
 ---
 
 ## ✨ Overview
-In this work, we developed a **robust ensemble framework** that models genome-wide **gene expression** and **microRNA (miRNA) expression** profiles separately, followed by an integrative analysis of miRNA–target pairs across multiple large, independent AML cohorts.
+This study presents a multi-stage computational framework integrating **principal component analysis (PCA), survival modeling, support vector machine (SVM) classification, and miRNA–gene target interaction analysis** to identify and evaluate molecular biomarkers associated with AML risk stratification.
 
-Using **PCA-based survival analysis framework** coupled with **support vector machine (SVM) classifiers validation**, we identified:
+The analytical framework includes:
 
-- **19-gene panel**  
-  - Includes established oncogenes (*HMGA2*, *TAL1*)  
-  - Includes novel candidates (*MLEC*, *NAGLU*)
+- Rule-based updating and harmonization of ELN-2017 risk annotations to ELN-2022.
+- Clinical data characterization and visualization.
+- PCA-based survival-associated biomarker discovery from gene and miRNA expression profiles.
+- SVM-based feature prioritization and multi-cohort validation.
+- Identification and evaluation of experimentally supported miRNA–gene regulatory interactions.
+- Molecular risk score construction and assessment of additional prognostic value beyond ELN-2022 and clinical covariates.
 
-- **16-miRNA panel**  
-  - Includes established tumore processors (*hsa-miR-26a-5p*, *hsa-miR-7b-3p*)
-  - Includes novel candidates (*hsa-miR-3613-5p*, "hsa-miR-942-5p")
-  - Demonstrated strong predictive power
+---
 
-- **10 biologically coherent miRNA–gene regulatory pairs**  
-  - Further improved patient stratification performance
+## Analysis Workflow
 
-- **Integrated miRNA:target models achieved high performance**  
-  - **AUC = 0.923**, outperforming single-omic models  
-  - Underscored the complementary roles of **oncogenic mRNAs** and **tumor-suppressive miRNAs**
+The overall analytical workflow is illustrated below.
 
-- **Results were validated across multiple AML cohorts**
-  - highlighting reproducibility and clinical relevance
+![Biomarker Discovery Workflow](Figures/Workflow.pdf)
 
-- **Cox regression–based risk score for AML patient stratification**  
-  - Model comparison demonstrated that our risk score provides superior prognostic value compared with ELN
-
-- **A reproducible rule-based approach for updating publicly available ELN-2017 annotations to ELN-2022**   
+The workflow summarizes the major stages of molecular biomarker discovery, feature prioritization, external validation, regulatory interaction analysis, and prognostic risk assessment.
 
 ---
 
 ## 📂 Repository Contents
-The provided code supports:
-- Data preprocessing
-- PCA-based ensemble analysis framework
-- Survival-informed feature extraction
-- Multi-cohort validation through SVM models
-- Rule-based method for updating ELN 2017 to ELN 2022
+The repository provides R scripts and analytical workflows supporting:
 
+- **ELN-2022 Risk Classification** — Rule-based updating and harmonization of ELN-2017 risk annotations to ELN-2022.
+- **Clinical Data Visualization** — Exploration and visualization of clinical characteristics and AML risk groups.
+- **PCA-Based Survival Biomarker Discovery** — PCA-based analysis and survival-informed feature extraction from gene and miRNA expression profiles.
+- **SVM-Based Feature Prioritization and Validation** — Gene- and miRNA-based classification models with multi-cohort validation.
+- **miRNA–Gene Target Interaction Analysis** — Identification and evaluation of experimentally supported miRNA–gene regulatory interactions.
+- **Molecular Risk Scoring** — Construction of molecular risk scores and evaluation of prognostic value beyond ELN-2022 and clinical covariates.
+
+Detailed instructions, required packages, and execution procedures are provided in the `R Scripts/README.md` file and the corresponding analysis directories.
 ---
 
 ## 🔬 Significance
