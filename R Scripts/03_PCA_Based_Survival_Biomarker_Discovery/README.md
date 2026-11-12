@@ -6,10 +6,10 @@ The scripts represent the **initial discovery stage** of the gene-specific and m
 
 ## Scripts
 
-| Script | Analysis | Input files |
+| Script | Analysis |
 |---|---|---|
-| `Gene Specific_Step1_TCGA_GE_PCA_Discovery(1).R` | PCA, survival-associated PC identification, and candidate gene selection | `renormalized_separate_cpm_gt1_TCGA_UQ.txt`, `data_clinical_patient_ordered.csv` |
-| `miRNA Specific_Step1_TCGA_miRNA_Expression_PCA_Discovery(1).R` | PCA, survival-associated PC identification, and candidate miRNA selection | `miRNA_cpm_gt1_TCGA.txt`, `TCGA_clinical_updated_ELN2022.csv` |
+| `Gene Specific_Step1_TCGA_GE_PCA_Discovery(1).R` | PCA, survival-associated PC identification, and candidate gene selection |
+| `miRNA Specific_Step1_TCGA_miRNA_Expression_PCA_Discovery(1).R` | PCA, survival-associated PC identification, and candidate miRNA selection | 
 
 ## Workflow
 
