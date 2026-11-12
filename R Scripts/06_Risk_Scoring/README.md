@@ -31,7 +31,7 @@ R packages: `dplyr`, `ggplot2`, `ggalluvial`, and `gridExtra`.
 3. Run:
 
 ```bash
-Rscript "miRNA Target Pairs_Step4_Risk_Score(1).R"
+Rscript "miRNA Target Pairs_Step4_Risk_Score.R"
 ```
 
 ## Interpretation notes
