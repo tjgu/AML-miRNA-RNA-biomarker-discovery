@@ -7,7 +7,7 @@ The scripts represent the **initial discovery stage** of the gene-specific and m
 ## Scripts
 
 | Script | Analysis |
-|---|---|---|
+|---|---|
 | `Gene Specific_Step1_TCGA_GE_PCA_Discovery(1).R` | PCA, survival-associated PC identification, and candidate gene selection |
 | `miRNA Specific_Step1_TCGA_miRNA_Expression_PCA_Discovery(1).R` | PCA, survival-associated PC identification, and candidate miRNA selection | 
 
