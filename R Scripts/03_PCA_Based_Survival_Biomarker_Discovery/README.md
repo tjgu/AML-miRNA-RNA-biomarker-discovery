@@ -27,8 +27,8 @@ install.packages(c("survival", "dplyr", "ggplot2", "gridExtra"))
 Update the `setwd()`, `base_dir`, `data_dir`, and `out_dir` paths in the scripts to match your local environment, and place the required input files in the configured data directory. Then run:
 
 ```bash
-Rscript "Gene Specific_Step1_TCGA_GE_PCA_Discovery(1).R"
-Rscript "miRNA Specific_Step1_TCGA_miRNA_Expression_PCA_Discovery(1).R"
+Rscript "Gene Specific_Step1_TCGA_GE_PCA_Discovery.R"
+Rscript "miRNA Specific_Step1_TCGA_miRNA_Expression_PCA_Discovery.R"
 ```
 
 The scripts print significant PC and selected-feature information to the console. The gene script displays a scree plot interactively; the miRNA script additionally saves scree, PCA comparison, and cumulative-loading plots as TIFF files to its configured output directory. Neither script currently writes the final selected-feature list to a file automatically.
