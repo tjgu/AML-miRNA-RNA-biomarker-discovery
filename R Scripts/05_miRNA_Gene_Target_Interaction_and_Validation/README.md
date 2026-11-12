@@ -6,9 +6,9 @@ This directory contains R scripts and supporting documentation for examining miR
 
 | Step | File | Purpose |
 | --- | --- | --- |
-| 3.1 | `miRNA Target Pairs_Step3.1 TarBase_Identified_Pairs(1).txt` | Describes manual identification of experimentally validated miRNA–gene interactions using TarBase v9.0. |
-| 3.2 | `miRNA Target Pairs_Step3.2_Correlation_Calculation(1).R` | Matches TCGA-LAML gene and miRNA samples and calculates Spearman correlations for **16 predefined pairs** among ELN-2022 Favorable/Adverse cases. |
-| 3.3 | `miRNA Target Pairs_Step3.3_GAML_Validation_ROC(1).R` | Trains radial SVM models in TCGA-LAML and compares gene-only, miRNA-only, and combined panels with external GAML validation. |
+| 3.1 | `miRNA Target Pairs_Step3.1 TarBase_Identified_Pairs.txt` | Describes manual identification of experimentally validated miRNA–gene interactions using TarBase v9.0. |
+| 3.2 | `miRNA Target Pairs_Step3.2_Correlation_Calculation.R` | Matches TCGA-LAML gene and miRNA samples and calculates Spearman correlations for **16 predefined pairs** among ELN-2022 Favorable/Adverse cases. |
+| 3.3 | `miRNA Target Pairs_Step3.3_GAML_Validation_ROC.R` | Trains radial SVM models in TCGA-LAML and compares gene-only, miRNA-only, and combined panels with external GAML validation. |
 
 
 ## R requirements
