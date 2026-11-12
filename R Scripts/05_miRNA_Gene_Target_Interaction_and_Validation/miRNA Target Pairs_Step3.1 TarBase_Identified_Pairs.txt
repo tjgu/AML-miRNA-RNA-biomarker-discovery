@@ -1,0 +1,19 @@
+# Description:
+# This step identifies experimentally validated miRNA–gene interactions
+# using TarBase v9.0 (https://dianalab.e-ce.uth.gr/tarbasev9).
+#
+# Input:
+# Top genes and miRNAs selected from SVM analyses.
+#
+# Analysis:
+# The selected genes and miRNAs are screened against TarBase to identify
+# experimentally validated miRNA–gene pairs. These pairs are subsequently
+# evaluated using correlation analysis to determine the direction,
+# strength, and statistical significance of their associations.
+#
+# Output:
+# A list of TarBase-validated miRNA–gene pairs and correlation results,
+# including correlation coefficients and p-values, highlighting pairs
+# with statistically significant associations. All possible pairs of miRNA-genes were
+# then manually identified for correlation calculation in 
+# miRNA Target Pairs_Step3.2_Correlation_Calculation.R
