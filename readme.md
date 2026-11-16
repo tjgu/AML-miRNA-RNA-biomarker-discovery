@@ -53,7 +53,7 @@ tgu at versiti.org
 ---
 
 ## 📖 Citation
-If you use this code, please cite our manuscript:
+If you use this code or build upon this work, please cite our manuscript:
 
 > *Discovery of miRNA–RNA Biomarkers for Risk Stratification in Acute Myeloid Leukemia with Multi-Cohort Validation*  
 > Authors: [Dona Hasini Gammune, Doan Bui, Tongjun Gu]  
