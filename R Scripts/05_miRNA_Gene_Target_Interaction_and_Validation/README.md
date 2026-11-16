@@ -44,7 +44,6 @@ install.packages(c("ggplot2", "dplyr", "pROC", "caret", "kernlab"))
 - The TCGA classification task compares **ELN-2022 Favorable vs Adverse** cases.
 - The GAML evaluation maps **Tumor → Adverse** and **Normal → Favorable** as binary proxy labels. **These are not GAML ELN-2022 risk categories**, so GAML ROC/AUC results should not be described as direct external validation of ELN-2022 risk classification.
 - The supplied SVM script independently scales TCGA and GAML expression data, and also uses caret preprocessing. Preserve this behavior when reproducing the provided analysis, but consider preprocessing consistency when interpreting transfer performance.
-- The scripts contain machine-specific absolute paths; adjust them for your environment before execution.
 
 ## Resource
 
