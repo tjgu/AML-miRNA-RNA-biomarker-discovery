@@ -60,7 +60,7 @@ Rscript "miRNA_Based/miRNA Specific_Step2_TCGA_Discovery_and_GAML_Validation.R"
 
 ## Important notes
 
-- **GAML labels are histology-based**, not actual ELN-2022 categories: Tumor/non-Normal is mapped to “Adverse,” and Normal to “Favorable” for the classification comparison. GAML ROC results should not be described as external validation of ELN-2022 risk prediction.
-- ESAML is used for gene-based external validation; the supplied miRNA script validates only in GAML.
+- **GAML labels are histology-based**, not actual ELN-2022 categories: Tumor/non-Normal is mapped to “Adverse,” and Normal to “Favorable” for the classification comparison.
+- ESAML and GAML are used for gene-based external validation; the supplied miRNA script validates only in GAML.
 - The external validation scripts independently scale cohorts, following their implemented workflow. Review preprocessing carefully when interpreting transfer performance.
 - Although the same random seed is used, the SVM model involves cross-validation and hyperparameter optimization, and differences in R package versions, numerical libraries, and  random-number handling can lead to small variations in the fitted model and predicted probabilities. 
