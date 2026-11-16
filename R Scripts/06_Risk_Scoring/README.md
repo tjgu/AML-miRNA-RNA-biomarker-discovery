@@ -37,5 +37,4 @@ Rscript "miRNA Target Pairs_Step4_Risk_Score.R"
 ## Interpretation notes
 
 - The high/low classification is **relative to the median score of the analyzed cohort**, not a clinically established cutoff.
-- The boxplots display observed survival times; they do not account for censoring in the way a Kaplan–Meier or Cox survival analysis would.
 - Verify expression units, column names, and clinical coding before running the analysis.
