@@ -13,7 +13,7 @@ The BEATAML2.0 script additionally reads `renormalized_separate_cpm_BEATAML_UQ.t
 
 ## Analyses
 
-- **TCGA-LAML:** Overall survival and age by ELN-2022 risk group; Kaplan–Meier survival by ELN risk, age category, and sex; and ethnicity/race-related survival visualizations. The script saves manuscript-oriented TIFF figures (Figure 1A–1D and Supplementary Figure 2B–2C).
+- **TCGA-LAML:** Overall survival and age by ELN-2022 risk group; Kaplan–Meier survival by ELN risk, age category, and sex; and ethnicity/race-related survival visualizations. The script saves manuscript-oriented TIFF figures.
 - **BEATAML2.0:** Bar plots of ELN risk and demographic distributions; boxplots of age and overall survival across clinical groups; and Kaplan–Meier curves by ELN risk, age, sex, and ethnicity. Plots are generated in the R session.
 
 ## Requirements
