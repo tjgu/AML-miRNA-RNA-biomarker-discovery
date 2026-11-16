@@ -40,7 +40,7 @@ The repository provides R scripts and analytical workflows supporting:
 - **miRNA–Gene Target Interaction Analysis** — Identification and evaluation of experimentally supported miRNA–gene regulatory interactions.
 - **Molecular Risk Scoring** — Construction of molecular risk scores and evaluation of prognostic value beyond ELN-2022 and clinical covariates.
 
-Detailed instructions, required packages, and execution procedures are provided in the `R Scripts/README.md` file and the corresponding analysis directories.
+**Detailed instructions, required packages, and execution procedures are provided in the `R Scripts/README.md` file and the corresponding analysis directories.**
 ---
 
 ## 🔬 Significance
